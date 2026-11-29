@@ -1,4 +1,28 @@
 UNRELEASED:
+  * Chromium and Firefox browsers no longer installed by default
+  * Browser selection page in wizard now chooses a browser to install rather than selecting one as a default
+  * New browser-choice application runs when a browser shortcut is accessed, offering a choice of browsers to install
+  * New "about" page in Control Centre displays current hardware and software information
+  * Presets for monitor brightness control added to Shortcuts in Control Centre
+  * Battery panel plugin now supports reading of capacity if charge and energy are not reported
+  * Connect panel plugin now uses presence on DBus to determine if Connect is installed rather than testing service itself
+  * Removal of obsolete option to synchronise time via ntpd from various applications which used PackageKit to install or update
+  * Security - PolicyKit rules for system timesync and printer discovery tightened up to prevent abuse to run unauthorised code
+  * Security - PolicyKit rules for software install now require password authentication to install or remove software via Recommended Software
+  * Bug fix - switching to dark theme now changes appearance of mousepad text editor
+  * Bug fix - ejecter plugin now correctly handles devices with spaces in the name
+  * Bug fix - dock icon launcher not displaying applications launched via the alternatives system under correct icons
+  * Bug fix - potential crash in panel system tray plugin if an item registers more than once
+  * Bug fix - icon paths now correctly set in panel system tray plugin
+  * Bug fix - switching to dark theme under X caused Control Centre to crash
+  * Bug fix - some applications were still using sudo to force time sync before PackageKit operations, causing the process to hang
+  * Bug fix - pcmanfm unable to access menu cache when running under sudo
+  * Bug fix - Recommended Software not correctly filtering on architecture for x86
+  * rpi-connect updated to version 2.15.0
+  * rpi-eeprom updated to version 28.38
+  * Raspberry Pi firmware 6f0881cba8bea8ec24956a5718714730e9936ec5
+  * Linux kernel 6.18.60 - 0b41724521c9adf5399409d02aece6c1df0a4432
+2026-10-06:
   * Added tooltips to indicate function of widgets in Widget panel in Control Centre
   * In menu plugin, only reloaded menu on cache update, rather than before opening
   * Old source for standalone control panel applications removed
