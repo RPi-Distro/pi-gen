@@ -4,5 +4,7 @@ config
 postrun.sh
 SKIP
 SKIP_IMAGES
+!stage5/SKIP
+!stage5/SKIP_IMAGES
 .pc
 *-pc
